@@ -1,6 +1,6 @@
 name: Build TRE Admin APK
 
-# Github repo te rakhben: .github/workflows/build-admin.yml
+# Github repo te rakhben: .github/workflows/build.yml
 # Repo PRIVATE rakhben. Settings > Secrets and variables > Actions e ei secret gula add korben:
 #   ADMIN_URL      = https://tretour.cu.ma/<ADMIN_PATH>/login   (apnar admin login page er full URL)
 #   KEYSTORE_B64   = (optional) apnar signing keystore er base64. Na dile prothombar auto toiri hobe
